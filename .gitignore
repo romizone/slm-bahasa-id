@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual env
+venv/
+.env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Deploy temp
+deploy_package/
+
+# Large files (model weights handled by output_slm/)
+*.safetensors
+
+# Extracted data (can be regenerated)
+kbbi_raw.txt
